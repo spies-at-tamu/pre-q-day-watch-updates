@@ -1,5 +1,5 @@
 name: Track a site every day
-description: Ask the Quantum-Safe Web Tracker to check a website once a day.
+description: Ask Pre-Q-Day Watch to check a website once a day.
 title: "Track a site"
 labels: ["site-request"]
 body:

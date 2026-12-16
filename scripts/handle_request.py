@@ -23,7 +23,7 @@ import urllib.request
 from pathlib import Path
 
 API = "https://quantum-safe-tracker-api.onrender.com/check?host="
-TRACKER = "https://spies-at-tamu.github.io/quantum-safe-tracker/"
+TRACKER = "https://spies-at-tamu.github.io/pre-q-day-watch/"
 LIST = Path(__file__).resolve().parent.parent / "requested.txt"
 MAX_SITES = 5000
 HOST_RE = re.compile(r"^(?=.{4,253}$)([a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}$")

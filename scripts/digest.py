@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Weekly summary of the Quantum-Safe Web Tracker, published as a GitHub release.
+"""Weekly summary of Pre-Q-Day Watch, published as a GitHub release.
 
 People who watch this repository's releases get it by email; the releases page also has an Atom feed.
 Only the newest few releases are kept, so the repository does not build up a public history of the data.
@@ -15,7 +15,7 @@ import subprocess
 import urllib.request
 from pathlib import Path
 
-TRACKER = "https://spies-at-tamu.github.io/quantum-safe-tracker/"
+TRACKER = "https://spies-at-tamu.github.io/pre-q-day-watch/"
 CUTOFF = dt.date(2027, 3, 15)
 KEEP = int(os.environ.get("KEEP", "4"))
 DRY = os.environ.get("DRY_RUN") == "1"
@@ -53,7 +53,7 @@ def main() -> None:
     days_left = (CUTOFF - dt.date.today()).days
 
     # the opening: one sentence a reporter can quote as it is, with a number and a named example (advisor 2026-12-12)
-    lead = (f"As of {long_day(now['date'])}, {n_now:,} of the {now['ok']:,} websites that the Quantum-Safe Web Tracker "
+    lead = (f"As of {long_day(now['date'])}, {n_now:,} of the {now['ok']:,} websites that Pre-Q-Day Watch "
             f"at Texas A&M University checks every day still chain to a P-256 CA key, which Chrome plans to stop "
             f"trusting on 15 March 2027.")
     if before:
@@ -109,7 +109,7 @@ def main() -> None:
         lines.append("")
     lines += [f"Full tracker: {TRACKER}",
               f"Check any site: {TRACKER}#check",
-              f"Ask us to follow a site every day: https://github.com/spies-at-tamu/quantum-safe-tracker-updates/issues/new?template=request-site.yml",
+              f"Ask us to follow a site every day: https://github.com/spies-at-tamu/pre-q-day-watch-updates/issues/new?template=request-site.yml",
               "",
               "You get this because you watch the releases of this repository. To stop, click Watch at the top of "
               "the repository and choose Participating and @mentions.",
